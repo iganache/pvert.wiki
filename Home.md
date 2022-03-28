@@ -3,8 +3,10 @@ pvert is a set of Python and MATLAB codes for modeling radar backscatter and emi
 
 ## Usage
 
+
 ### Step 1: Create conda environment using the yml file and activate the environemnt
 `conda env create --name py36-vrt --file=py36-vrt.yml`
+
 `conda activate py36-vrt`
 
 
@@ -15,8 +17,12 @@ Activate the newly created conda environment if not already activated.
 Execute the following set of commands within the new conda environemnt.
 
 `cd <matlabroot>/extern/engines/python`
+
 `sudo mkdir build`
+
 `sudo chmod 777 build`
+
 `python setup.py install`
+
 
 ### Step 3: Modify input and output variables in run_vrt.py
