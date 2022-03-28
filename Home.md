@@ -120,4 +120,22 @@ Once the input and output variables have been set, execute the run_vrt.py to com
 | :---         |    :---    | :---    |
 | **thetai**  | Incidence angle | degrees |
 | **d**  | Depth of layer (between atmosphere and substrate)  | meters |
-| **d**  | Depth of layer (between atmosphere and substrate)  | meters |
+| **atm_eps**  | Complex permittivity of the atmosphere  |  |
+| **eps_1r**  | Real part of the complex permittivity of the layer  |  |
+| **eps_1i**  | Imaginary part of the complex permittivity of the layer  |  |
+| **eps_2r**  | Real part of the complex permittivity of the substrate  |  |
+| **eps_2i**  | Imaginary part of the complex permittivity of the substrate  |  |
+| **eps_incr**  | Real part of the complex permittivity of inclusions  |  |
+| **eps_inci**  | Imaginary part of the complex permittivity of inclusions  |  |
+| **s1**  | RMS height of the upper interface of the layer  | meters |
+| **s2**  | RMS height of the lower interface of the layer  | meters |
+| **cl1**  | correlation length of the upper interface of the layer  | meters |
+| **cl2**  | correlation length of the lower interface of the layer  | meters |
+| **psdfunc**  | Size distribution of inclusions. See [pytmatrix](https://pypi.org/project/pytmatrix/) for acceptable values |  |
+| **n0**  | Number of inclusions. See [pytmatrix](https://pypi.org/project/pytmatrix/) |  |
+| **volfrac**  | Volume fraction of inclusions. See [pytmatrix](https://pypi.org/project/pytmatrix/) |  |
+| **Dmax**  | Maximum diameter of inclusions. See [pytmatrix](https://pypi.org/project/pytmatrix/) | meters |
+| **Lambda, mu**  | Size distribution parameters for inclusions. See [pytmatrix](https://pypi.org/project/pytmatrix/) |  |
+| **a**  | Size of inclusion when not using a particle size distribution (not recommended; using size distribution is more realistic) | meters |
+| **abyc**  | Axis ratio of inclusions. See [pytmatrix](https://pypi.org/project/pytmatrix/) |  |
+| **alpha, beta**  | Euler angles for inclusions. See [pytmatrix](https://pypi.org/project/pytmatrix/) | degrees |
