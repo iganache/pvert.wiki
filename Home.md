@@ -28,7 +28,7 @@ Execute the following set of commands within the new conda environemnt.
 ### Step 3: Modify input and output variables in run_vrt.py
 Open and edit the run_vrt file to set the following.
 
-- input parameter values in the input dictionary
+- input parameter values in the input dictionary (description of each parameter is given in the next section)
 
 - types of scattering mechanism to model 
 
@@ -110,4 +110,12 @@ Note that all input parameters must be defined in the input dictionary even if a
 ### Step 4: Run the backscatter and emission model
 
 Once the input and output variables have been set, execute the run_vrt.py to compute backscatter and emissivity.
+
 `python run_vrt.py'
+
+
+## Description of input parameters
+
+|    Parameter | Descripion |
+| :---         |    :---    |
+| **thetai**  | Incidence angle in degrees |
