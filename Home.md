@@ -34,7 +34,9 @@ Open and edit the run_vrt file to set
 
 - output csv file path
 
-** Example 1 - surface scattering **
+
+**Example 1 - surface scattering**
+
 
 `dict_list = generate_dictlist(thetai=list(np.linspace(0.0, 80.0, 10)),
                                    d=[0.126], 
