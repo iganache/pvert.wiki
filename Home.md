@@ -29,10 +29,12 @@ Execute the following set of commands within the new conda environemnt.
 Open and edit the run_vrt file to set 
 
 - input parameter values in the input dictionary
+
 - types of scattering mechanism to model 
+
 - output csv file path
 
-## Example 1 - surface scattering
+** Example 1 - surface scattering **
 
 `dict_list = generate_dictlist(thetai=list(np.linspace(0.0, 80.0, 10)),
                                    d=[0.126], 
