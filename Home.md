@@ -26,7 +26,7 @@ Execute the following set of commands within the new conda environemnt.
 
 
 ### Step 3: Modify input and output variables in run_vrt.py
-Open and edit the run_vrt file to set 
+Open and edit the run_vrt file to set the following.
 
 - input parameter values in the input dictionary
 
@@ -40,19 +40,74 @@ Open and edit the run_vrt file to set
 
 ```
 dict_list = generate_dictlist(thetai=list(np.linspace(0.0, 80.0, 10)),
+                                   d=[None], 
+                                   atm_eps = [1+0j], 
+                                   eps2r=[None], eps2i=[None],
+                                   eps1r=[5, 7], eps1i=[.01],
+                                   epsincr=[None], epsinci=[None],
+                                   s1=[0.026, 0.04], s2=[None],
+                                   cl1 = [None], cl2 = [None],
+                                   psdfunc = ["exponential"],
+                                   n0 = [None], volfrac = [None], 
+                                   Dmax = [None], Lambda = [None], mu = [None],
+                                   a=[None], abyc= [None], 
+                                   alpha=[None], beta=[None])
+
+scattertypes = [["surface"]]
+
+outfile = "Results/surface.csv"
+```
+
+**Example 2 - subsurface scattering**
+
+
+```
+dict_list = generate_dictlist(thetai=list(np.linspace(0.0, 80.0, 10)),
                                    d=[0.126], 
                                    atm_eps = [1+0j], 
-                                   eps2r=[9], eps2i=[0.1],
+                                   eps2r=[8], eps2i=[100],
+                                   eps1r=[5, 7], eps1i=[.01],
+                                   epsincr=[None], epsinci=[None],
+                                   s1=[0.01], s2=[0.04],
+                                   cl1 = [0.5], cl2 = [0.5],
+                                   psdfunc = [None],
+                                   n0 = [None], volfrac = [None], 
+                                   Dmax = [None], Lambda = [None], mu = [None],
+                                   a=[None], abyc= [None], 
+                                   alpha=[None], beta=[None])
+
+scattertypes = [["surface", "subsurface"]]
+
+outfile = "Results/subsurface_dielectric.csv"
+```
+
+**Example 3  - volume scattering**
+
+
+```
+dict_list = generate_dictlist(thetai=list(np.linspace(0.0, 80.0, 10)),
+                                   d=[50], 
+                                   atm_eps = [1+0j], 
+                                   eps2r=[8], eps2i=[0.01],
                                    eps1r=[5, 7], eps1i=[.01],
                                    epsincr=[6], epsinci=[.05],
-                                   s1=[0.026, 0.04], s2=[0.008],
+                                   s1=[0.01], s2=[0.04],
                                    cl1 = [0.5], cl2 = [0.5],
                                    psdfunc = ["exponential"],
-                                   n0 = [1], volfrac = [0.1], 
-                                   Dmax = [0.03], Lambda = [500], mu = [100],
+                                   n0 = [1e8], volfrac = [.05], 
+                                   Dmax = [0.016], Lambda = [205], mu = [50],
                                    a=[None], abyc= [1.0], 
                                    alpha=[0.], beta=[0.])
 
-scattertypes = [["surface"]]
-outfile = "Results/surface/case1.csv"
+scattertypes = [["surface", "subsurface", "volume", "volume-subsurface"]]
+
+outfile = "Results/volume.csv"
 ```
+
+Note that all input parameters must be defined in the input dictionary even if all the parameters don't get used.
+
+
+### Step 4: Run the backscatter and emission model
+
+Once the input and output variables have been set, execute the run_vrt.py to compute backscatter and emissivity.
+`python run_vrt.py'
