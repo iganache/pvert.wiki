@@ -38,7 +38,8 @@ Open and edit the run_vrt file to set
 **Example 1 - surface scattering**
 
 
-`dict_list = generate_dictlist(thetai=list(np.linspace(0.0, 80.0, 10)),
+```
+dict_list = generate_dictlist(thetai=list(np.linspace(0.0, 80.0, 10)),
                                    d=[0.126], 
                                    atm_eps = [1+0j], 
                                    eps2r=[9], eps2i=[0.1],
@@ -54,4 +55,4 @@ Open and edit the run_vrt file to set
 
 scattertypes = [["surface"]]
 outfile = "Results/surface/case1.csv"
-`
+```
