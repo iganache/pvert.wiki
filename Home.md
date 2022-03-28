@@ -116,6 +116,8 @@ Once the input and output variables have been set, execute the run_vrt.py to com
 
 ## Description of input parameters
 
-|    Parameter | Descripion |
-| :---         |    :---    |
-| **thetai**  | Incidence angle in degrees |
+|    Parameter | Descripion | Units |
+| :---         |    :---    | :---    |
+| **thetai**  | Incidence angle | degrees |
+| **d**  | Depth of layer (between atmosphere and substrate)  | meters |
+| **d**  | Depth of layer (between atmosphere and substrate)  | meters |
